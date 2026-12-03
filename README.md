@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/JustCynass/badusb_payloadbuilder/refs/heads/main/banner.png" alt="BadUSB-Banner" width="9999">
+    <img src="https://raw.githubusercontent.com/0xnura/badusb_payloadbuilder/refs/heads/main/banner.png" alt="BadUSB-Banner" width="9999">
 </p>
 
 # ⚡ BadUSB - Payload Builder
@@ -49,11 +49,11 @@ This project is entirely **front-end** (developed using HTML/CSS/JavaScript). It
 
 1. Clone the repository to your machine:
    ```bash
-   git clone https://github.com/JustCynass/badusb_payloadbuilder
+   git clone https://github.com/0xnura/badusb_payloadbuilder
    ```
 2. Simply open the `index.html` file in your favorite modern web browser.
 
-3. Simply go to the Live Web 🔗`https://justcynass.github.io/badusb_payloadbuilder/`
+3. Simply go to the Live Web 🔗`https://0xnura.github.io/badusb_payloadbuilder/`
 
 ---
 
